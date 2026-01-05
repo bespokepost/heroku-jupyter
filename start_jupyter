@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 
 echo "Starting pgcontents initialization"
-echo "DATABASE_URL is $DATABASE_URL"
-pgcontents init --no-prompt -l ${DATABASE_URL/postgres:/postgresql:} || exit 1
+#echo "DATABASE_URL is $DATABASE_URL"
+#pgcontents init --no-prompt -l ${DATABASE_URL/postgres:/postgresql:} || exit 1
 
 echo "pgcontents initialized"
 
